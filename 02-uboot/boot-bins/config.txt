@@ -1,0 +1,7 @@
+enable_uart=1 # for using a serial port as a debugging port (can be configured more, see uart_2ndstage on the docs)
+kernel=u-boot.bin
+arm_64bit=1 #starts kernel in 64 bit mode, if 0 it will start in 32 bit mode
+dtoverlay=disable-bt.dtbo #board overlay to disable bluetooth. necessary to use a serial port as a debugging port.
+
+# the RPi firmware reads this file and then launches the kernel. in this case we are using uboot binary as a kernel, but normally this should be a .img file
+
